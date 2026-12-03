@@ -607,7 +607,7 @@ private class NexoOrbView(
         val secondRect = RectF(cx - radius * 1.35f, cy - radius * 0.94f,
             cx + radius * 1.35f, cy + radius * 0.94f)
         paint.color = withAlpha(accentTwo, 150)
-        paint.strokeWidth = dp(1.5f).toFloat()
+        paint.strokeWidth = dp(1).toFloat() * 1.5f
         canvas.save()
         canvas.rotate(-rotation * 0.58f, cx, cy)
         canvas.drawOval(secondRect, paint)
